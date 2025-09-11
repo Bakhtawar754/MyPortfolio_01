@@ -16,8 +16,7 @@ export default function ContactSection() {
           <div className="contact-info">
             <h3>Get in Touch</h3>
             <p>📍 Karachi, Pakistan</p>
-            <p>📧 bakhtawarsmit@gmail.com</p>
-            <p>📞 +92 311 0356751</p>
+            <p>📧 bakhtawa.r.6741@gmail.com</p>
           </div>
 
           {/* Contact Form */}
